@@ -17,5 +17,5 @@ This repository contains anonymized materials for reproducing the analyses of th
 
 <a id="references"></a>
 ## References
-- Open-Source Psychometrics Project (2014). *Answers to the IPIP HEXACO equivalent scales [Dataset]*. (Accessed 2026/10/11)
-- Petras, Nils & Michael Dantlgraber (2022). *IPV: Item Pool Visualization [R package version 1.0.0]*. URL: [https://CRAN.R-project.org/package=IPV](https://CRAN.R-project.org/package=IPV)
+- Open-Source Psychometrics Project (2014). *Answers to the IPIP HEXACO equivalent scales [Dataset]*. URL: [https://openpsychometrics.org/](https://openpsychometrics.org/) (Accessed 2026-11-30)
+- Petras, Nils & Michael Dantlgraber (2022). *IPV: Item Pool Visualization [R package version 1.0.0]*. URL: [https://CRAN.R-project.org/package=IPV](https://CRAN.R-project.org/package=IPV) (Accessed 2026-11-30)
