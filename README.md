@@ -5,8 +5,10 @@ This repository contains anonymized materials for reproducing the analyses of th
 - To reproduce all analyses detailed in the main paper, see the 'analysis.R'-file in the 'Supplementary Materials'-folder.
 - To reproduce the numerical evidence corroborating the mathematical derivations/proof reported in the supplementary materials-paper, see the 'derivation_validation_script.R'-file in the 'Supplementary Materials'-folder.
 - For the BFSR index function reported in the supplementary materials-paper, see the 'bfsr_function_R.R'-file in the 'Supplementary Materials'-folder.
+- The materials associated with the Monte Carlo-based numerical experiment for comparing the sampling characteristics of the BFSR and FSR indices are found in the 'Simulation'-subfolder.
+- The materials associated with the demonstration using the empirical materials from the Open-Source Psychometrics Project (2014; provided in Petras & Dantlgraber, 2022) are found in the 'Demonstration'-subfolder.
 
-The materials associated with the Monte Carlo-based numerical experiment for comparing the sampling characteristics of the BFSR and FSR indices are found in the 'Simulation'-subfolder. The materials associated with the demonstration using the empirical materials from the Open-Source Psychometrics Project (2014; provided in Petras & Dantlgraber, 2022) are found in the 'Demonstration'-subfolder. Note that not all materials can be provided here due to limitations on upload-size by Github, but these can nevertheless be reproduced using the scripts provided in the 'Supplementary Materials'-folder.
+**Note**. Not all materials can be provided here due to limitations on upload-size by Github, but these can nevertheless be reproduced using the scripts provided in the 'Supplementary Materials'-folder.
 
 <a id="license"></a>
 ## Copyright & License (Addendum)
